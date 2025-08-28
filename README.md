@@ -41,16 +41,13 @@ ii. Clicked on “Permissions” tab, then “Bucket policy”, then “Edit”,
 
 {
   "Version": "2012-10-17",
-  "Statement": [
-    {
+  "Statement": {
       "Sid": "PublicReadObjectsForWebsite",
       "Effect": "Allow",
       "Principal": "*",
       "Action": "s3:GetObject",
       "Resource": "arn:aws:s3:::cloudlaunch-site-bucket/*"
     }
-  ]
-}
 
 #### D. Testing the static site
 i. Still on the same bucket, went to the “Properties” tab, then copied the wesite endpoint URL under “Static website hosting” and confirmed it’s accessible on the browser.
@@ -188,23 +185,11 @@ ii. Added Inbound rules with the details
 #### Implementation:
 i. Went back to IAM, clicked on "Policies"
 
-ii. Clicked to open the previously created “cloudlaunch-user-s3-policy”, clicked on “edit”, selected JSON, and included the permission below to the existing one:
-
-{
-			"Sid": "AllowReadOnlyOnVPCAndComponents",
-			"Effect": "Allow",
-			"Action": [
-				"ec2:DescribeVpcs",
-				"ec2:DescribeSubnets",
-				"ec2:DescribeInternetGateways",
-				"ec2:DescribeRouteTables",
-				"ec2:DescribeSecurityGroups"
-			],
-			"Resource": "*"
-}
+ii. Clicked to open the previously created “cloudlaunch-user-s3-policy”, clicked on “edit”, selected JSON, and included the VPC policy permission to it.
 
 ## Project Links
 S3 static site link: http://cloudlaunch-site-bucket-sentinelhg.s3-website.eu-north-1.amazonaws.com/
 
 CloudFront URL: https://dgj6n9jvmsvsf.cloudfront.net/
+
 
