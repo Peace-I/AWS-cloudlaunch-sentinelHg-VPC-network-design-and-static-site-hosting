@@ -17,9 +17,12 @@ Created an s3 bucket and named it “cloudlaunch-site-bucket-sentinelhg”, then
 ### Steps:
 #### A. Uploading files to S3 bucket
 i. Created an S3 bucket named “cloudlaunch-site-bucket-sentinelhg” (note: sentinelhg was added due to bucket name ownership rule on AWS).
+
 ii. Within the cloudlaunch-site-bucket-sentinelhg, I clicked on “Upload”, then “Add file”.
+
 iii. Selected the index.html file and other relevant folders of the application.
 Clicked Upload.
+
 This step successfully created and uploaded files.
 
 #### B. Configuring static website hosting for “cloudlaunch-site-bucket-sentinelhg” bucket
@@ -171,4 +174,5 @@ ii. Clicked to open the previously created “cloudlaunch-user-s3-policy”, cli
 
 ## Project Links
 S3 static site link: http://cloudlaunch-site-bucket-sentinelhg.s3-website.eu-north-1.amazonaws.com/
+
 CloudFront URL: https://dgj6n9jvmsvsf.cloudfront.net/
